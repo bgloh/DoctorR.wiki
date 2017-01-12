@@ -6,6 +6,6 @@ Welcome to the DoctorR wiki!
 
 
 성장곡선<br>
-![](DoctorR/img/성장곡선-남아0-36개월-신장.png)
+[[https://github.com/bgloh/DoctorR/DoctorR/blob/master/img/성장곡선-남아0-36개월-신장.png]]
 
  
